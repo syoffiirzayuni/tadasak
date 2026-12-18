@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Pusako.AI
 
 Pusako.AI adalah platform literasi warisan Minangkabau berbantuan AI yang dirancang untuk membantu pengguna mengenal dan memahami budaya serta pengetahuan lokal.
@@ -63,7 +63,3 @@ python -m unittest discover -s tests -v
 ```
 
 Swagger UI tersedia di `http://127.0.0.1:8080/docs`.
-=======
-# tadasak
-tessss
->>>>>>> origin/feature/zahra
